@@ -44,9 +44,27 @@ jobs:
           Get-Item $exe | Select-Object Name, Length
           Get-FileHash $exe -Algorithm SHA256 | Select-Object -ExpandProperty Hash
 
+      - name: Pack the Microsoft Store package
+        shell: pwsh
+        run: |
+          $stage = 'build\msix'
+          if (Test-Path $stage) { Remove-Item -Recurse -Force $stage }
+          New-Item -ItemType Directory -Force -Path $stage | Out-Null
+          Copy-Item build\MyCat.exe $stage
+          Copy-Item -Recurse store\Assets $stage\Assets
+          Copy-Item store\AppxManifest.xml $stage
+          $makeappx = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin" -Recurse -Filter makeappx.exe -ErrorAction SilentlyContinue |
+            Where-Object { $_.FullName -match '\\x64\\' } | Select-Object -First 1
+          if (!$makeappx) { throw 'makeappx.exe was not found on this runner.' }
+          & $makeappx.FullName pack /d $stage /p build\MyCat.msix /o
+          if ($LASTEXITCODE) { throw 'Packing the MSIX failed.' }
+          Get-Item build\MyCat.msix | Select-Object Name, Length
+
       - name: Upload the executable
         uses: actions/upload-artifact@v4
         with:
           name: MyCat-win64
-          path: build/MyCat.exe
+          path: |
+            build/MyCat.exe
+            build/MyCat.msix
           if-no-files-found: error
