@@ -63,7 +63,7 @@
 2. Put it anywhere you like and run it. There is no installer and no dependency to install first.
 3. Right-click the pet, or use the tray icon, to open settings.
 
-The single executable already contains all sixteen companions, the keyboard sounds and the artwork. Windows 10 and 11, 64-bit. If Windows SmartScreen warns about an unrecognised app, choose **More info → Run anyway**; the build is unsigned, and the [SHA-256](SHA256SUMS) is published so you can check the file you downloaded.
+The single executable already contains all sixteen companions, the keyboard sounds and the artwork. Windows 10 and 11, 64-bit. The build is not code-signed, so Windows may warn about an unrecognised app, and Defender occasionally treats a small unsigned binary as unwanted software. The [SHA-256](SHA256SUMS) is published so you can check that you have the file this repository built before you allow it. Reports of a false positive help: they go to Microsoft, and cleared files stay cleared.
 
 | Do this | To get this |
 | --- | --- |
