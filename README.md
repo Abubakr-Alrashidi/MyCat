@@ -14,7 +14,7 @@
   <br><br>
 
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2B2440?style=flat-square" alt="Windows 10 and 11">
-  <img src="https://img.shields.io/badge/version-2.1.1-2B2440?style=flat-square" alt="Version 2.1.1">
+  <img src="https://img.shields.io/badge/version-2.1.2-2B2440?style=flat-square" alt="Version 2.1.1">
   <img src="https://img.shields.io/badge/size-8.5%20MB-2B2440?style=flat-square" alt="8.5 MB">
   <img src="https://img.shields.io/badge/built%20with-C%2B%2B20-2B2440?style=flat-square" alt="C++20">
   <img src="https://img.shields.io/badge/license-MIT-2B2440?style=flat-square" alt="MIT license">

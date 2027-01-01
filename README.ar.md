@@ -14,7 +14,7 @@
   <br><br>
 
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2B2440?style=flat-square" alt="ويندوز 10 و11">
-  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-2.1.1-2B2440?style=flat-square" alt="الإصدار 2.1.1">
+  <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-2.1.2-2B2440?style=flat-square" alt="الإصدار 2.1.1">
   <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%AD%D8%AC%D9%85-8.5%20MB-2B2440?style=flat-square" alt="8.5 ميجابايت">
   <img src="https://img.shields.io/badge/C%2B%2B20-2B2440?style=flat-square" alt="C++20">
   <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B1%D8%AE%D8%B5%D8%A9-MIT-2B2440?style=flat-square" alt="رخصة MIT">

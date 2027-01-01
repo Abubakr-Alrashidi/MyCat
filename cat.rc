@@ -52,8 +52,8 @@ END
 #endif
 
 1 VERSIONINFO
- FILEVERSION 2,1,1,0
- PRODUCTVERSION 2,1,1,0
+ FILEVERSION 2,1,2,0
+ PRODUCTVERSION 2,1,2,0
  FILEFLAGSMASK 0x3fL
  FILEFLAGS 0
  FILEOS 0x40004L
@@ -64,8 +64,8 @@ BEGIN
   BLOCK "040904b0"
   BEGIN
    VALUE "FileDescription", "MyCat Desktop Companion"
-   VALUE "FileVersion", "2.1.1"
-   VALUE "ProductVersion", "2.1.1"
+   VALUE "FileVersion", "2.1.2"
+   VALUE "ProductVersion", "2.1.2"
    VALUE "InternalName", "MyCat"
    VALUE "OriginalFilename", "MyCat.exe"
    VALUE "ProductName", "MyCat"
