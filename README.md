@@ -114,6 +114,8 @@ Use UTF-8, document changes in English, and include both translations for UI tex
 
 ## Credits and licence
 
-The program code and the procedural drawing routines are [MIT licensed](LICENSE). The key sounds in `keys.pcm` come from two CC0 recordings by grcekh on Freesound. The character artwork comes from separate sources, and permission to redistribute it or use it commercially has not been verified, so read [NOTICE.md](NOTICE.md) and [assets/README.md](assets/README.md) before you reuse anything beyond the code.
+The program code and the procedural drawing routines are [MIT licensed](LICENSE). The key sounds in `keys.pcm` come from two CC0 recordings by grcekh on Freesound.
+
+The character and animal designs are not the author's work. All rights to them belong to their respective owners, and the author claims none of those rights. Permission to redistribute the artwork or use it commercially has not been verified, so read [NOTICE.md](NOTICE.md) and [assets/README.md](assets/README.md) before you reuse anything beyond the code.
 
 <div align="center"><sub>Made for people who work better with a cat on the keyboard.</sub></div>

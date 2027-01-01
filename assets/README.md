@@ -1,5 +1,7 @@
 # Character artwork
 
+The designs in this folder are not the author's work. All rights to them belong to their respective owners, and the author claims none of those rights.
+
 The application embeds all required resources at build time. It does not contact an art service or need access to the original reference folders at runtime.
 
 - Orbit uses the face from the supplied cat photograph in orbit.png. The reconstructed fur in clean-fur.png fills the regions obscured by the planetary artwork. The renderer combines the layers and the original file remains unchanged.
