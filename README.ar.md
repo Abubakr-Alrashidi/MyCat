@@ -3,13 +3,13 @@
 
   <br><br>
 
-  <a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat.exe">
+  <a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat-win64.zip">
     <img src="https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-Windows%20x64-2B2440?style=for-the-badge&logo=windows11&logoColor=FFE6BD" alt="تحميل MyCat لويندوز">
   </a>
 
   <br>
 
-  <b><a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat.exe">تحميل مباشر: MyCat.exe، 8.5 ميجابايت، بدون مثبّت</a></b>
+  <b><a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat-win64.zip">تحميل مباشر: MyCat-win64.zip، 8.3 ميجابايت، بدون مثبّت</a></b>
 
   <br><br>
 
@@ -61,7 +61,7 @@
 
 ## ابدأ
 
-1. حمّل `MyCat.exe` من [أحدث إصدار](https://github.com/Abubakr-Alrashidi/MyCat/releases/latest) (أو من [`build/MyCat.exe`](build/MyCat.exe) داخل المستودع).
+1. حمّل `MyCat-win64.zip` من [أحدث إصدار](https://github.com/Abubakr-Alrashidi/MyCat/releases/latest) وفك الضغط. جوّاه `MyCat.exe`، وهو نفسه [`build/MyCat.exe`](build/MyCat.exe) داخل المستودع.
 2. ضعه في أي مجلد وشغّله. لا مثبّت ولا متطلبات تُثبَّت أولًا.
 3. اضغط بزر الفأرة الأيمن على الحيوان، أو استخدم أيقونة الشريط، لتفتح الإعدادات.
 
@@ -103,6 +103,8 @@
 ## كيف بُني
 
 الساعة النشطة تستهدف 60 هرتز وتجدول الإطار التالي على ساعة رتيبة، وتتباطأ في وضع الاقتصاد بعد عدم النشاط. حركة الرسغ والرفع تعتمدان على الزمن المنقضي، فالضربة المتقطعة تحتفظ بسرعتها. حركة الرأس والجذع مستقلة. يخزّن المركّب على سطح المكتب اللوحة والخلفية والنصوص والرسم الحالي بعد تحجيمها، ولا يعيد الرسم إلا عند تغيّر الحالة الظاهرة.
+
+الكود كله في مجلد [`src/`](src)، وكل ملف في الجدول التالي يقع هناك.
 
 | الملفات | الغرض |
 | --- | --- |

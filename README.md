@@ -3,13 +3,13 @@
 
   <br><br>
 
-  <a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat.exe">
+  <a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat-win64.zip">
     <img src="https://img.shields.io/badge/Download-Windows%20x64-2B2440?style=for-the-badge&logo=windows11&logoColor=FFE6BD" alt="Download MyCat for Windows">
   </a>
 
   <br>
 
-  <b><a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat.exe">Direct download: MyCat.exe, 8.5 MB, no installer</a></b>
+  <b><a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat-win64.zip">Direct download: MyCat-win64.zip, 8.3 MB, no installer</a></b>
 
   <br><br>
 
@@ -59,7 +59,7 @@
 
 ## Get started
 
-1. Download `MyCat.exe` from the [latest release](https://github.com/Abubakr-Alrashidi/MyCat/releases/latest) (or from [`build/MyCat.exe`](build/MyCat.exe) in this repo).
+1. Download `MyCat-win64.zip` from the [latest release](https://github.com/Abubakr-Alrashidi/MyCat/releases/latest) and unzip it. Inside is `MyCat.exe`, the same file as [`build/MyCat.exe`](build/MyCat.exe) in this repo.
 2. Put it anywhere you like and run it. There is no installer and no dependency to install first.
 3. Right-click the pet, or use the tray icon, to open settings.
 
@@ -101,6 +101,8 @@ The build embeds the icon, the sounds and the licence. Drop `-Test` for a regula
 ## How it is put together
 
 The active clock targets 60 Hz and schedules the next frame against a monotonic clock, slowing down in economy mode after inactivity. Wrist travel and lift use elapsed time, so an interrupted strike keeps its velocity. Head and torso movement follow independently. The desktop compositor caches the scaled keyboard, background, labels and current artwork, and redraws only when the visible state changes.
+
+The source lives in [`src/`](src); every file in the table below is in that folder.
 
 | Files | Purpose |
 | --- | --- |

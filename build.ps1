@@ -24,7 +24,7 @@ try {
     if (!$LocalSettings) { $options += '-DMYCAT_SINGLE' }
     $libs = @('-lgdiplus', '-lgdi32', '-lcomdlg32', '-lshell32', '-lole32', '-loleaut32',
               '-luuid', '-lwinmm', '-lxinput9_1_0')
-    & g++ MyCat.cpp build/cat.res @options @defines -o $exe @libs
+    & g++ src/MyCat.cpp build/cat.res @options @defines -o $exe @libs
     if ($LASTEXITCODE) { throw 'C++ build failed.' }
     Write-Output "Built $exe"
 
