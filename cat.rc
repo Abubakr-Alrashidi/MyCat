@@ -1,0 +1,77 @@
+// Embed both the application icon and the license notice in the executable.
+1 ICON "MyCat.ico"
+2 RCDATA "LICENSE"
+
+#include <winres.h>
+101 DIALOGEX 0, 0, 266, 86
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+FONT 10, "Segoe UI"
+BEGIN
+  EDITTEXT 1001,10,12,246,20,ES_AUTOHSCROLL | WS_TABSTOP
+  DEFPUSHBUTTON "OK",IDOK,177,53,79,21
+  PUSHBUTTON "Cancel",IDCANCEL,90,53,79,21
+END
+102 DIALOGEX 0,0,308,243
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+FONT 10, "Segoe UI"
+BEGIN
+  LTEXT "",1002,10,9,288,25
+  EDITTEXT 1001,10,35,288,168,ES_MULTILINE | ES_AUTOVSCROLL | ES_WANTRETURN | WS_VSCROLL | WS_TABSTOP
+  PUSHBUTTON "Add program",1003,10,212,112,21
+  DEFPUSHBUTTON "OK",IDOK,219,212,79,21
+  PUSHBUTTON "Cancel",IDCANCEL,132,212,79,21
+END
+
+303 RCDATA "keys.pcm"
+
+103 DIALOGEX 0,0,260,148
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+FONT 10, "Segoe UI"
+BEGIN
+ LTEXT "",1101,10,14,172,20
+ EDITTEXT 1104,186,10,60,20,ES_NUMBER | WS_TABSTOP
+ LTEXT "",1102,10,46,172,20
+ EDITTEXT 1105,186,42,60,20,ES_NUMBER | WS_TABSTOP
+ LTEXT "",1103,10,78,172,20
+ EDITTEXT 1106,186,74,60,20,ES_NUMBER | WS_TABSTOP
+ DEFPUSHBUTTON "OK",IDOK,167,113,79,21
+ PUSHBUTTON "Cancel",IDCANCEL,80,113,79,21
+END
+
+#ifndef MYCAT_COMMUNITY
+ // Original artwork for the personal character shelf. No external files
+ // are opened when the user changes characters.
+ 410 RCDATA "assets/orbit.png"
+ 411 RCDATA "assets/doro.png"
+ 412 RCDATA "assets/professor.png"
+ 413 RCDATA "assets/kyaru.png"
+ 414 RCDATA "assets/rin.jpg"
+ 415 RCDATA "assets/pilot.png"
+ 416 RCDATA "assets/clean-fur.png"
+#endif
+
+1 VERSIONINFO
+ FILEVERSION 2,1,1,0
+ PRODUCTVERSION 2,1,1,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904b0"
+  BEGIN
+   VALUE "FileDescription", "MyCat Desktop Companion"
+   VALUE "FileVersion", "2.1.1"
+   VALUE "ProductVersion", "2.1.1"
+   VALUE "InternalName", "MyCat"
+   VALUE "OriginalFilename", "MyCat.exe"
+   VALUE "ProductName", "MyCat"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409,1200
+ END
+END
