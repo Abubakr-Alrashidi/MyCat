@@ -26,7 +26,7 @@
 
 **MyCat is a small, native Windows desktop pet.** A cat, a dog, a fox or one of thirteen other companions sits on a full 104-key keyboard, types along with you, and turns to follow your pointer with its eyes. It ships as a single 64-bit executable, keeps its settings in one file, and never talks to a server.
 
-![MyCat in motion](docs/motion.gif)
+<p align="center"><img src="docs/motion.gif" alt="MyCat in motion" width="62%"></p>
 
 ## What it does
 
