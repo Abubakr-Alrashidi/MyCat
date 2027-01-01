@@ -17,9 +17,7 @@
 
   <br><br>
 
-  <a href="README.ar.md">اقرأ بالعربية</a> ·
-  <a href="NOTICE.md">Asset credits</a> ·
-  <a href="SHA256SUMS">SHA-256</a>
+  <a href="README.ar.md">اقرأ بالعربية</a> · <a href="NOTICE.md">Asset credits</a> · <a href="SHA256SUMS">SHA-256</a>
 </div>
 
 <br>

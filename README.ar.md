@@ -17,9 +17,7 @@
 
   <br><br>
 
-  <a href="README.md">Read in English</a> ·
-  <a href="NOTICE.md">حقوق الأصول</a> ·
-  <a href="SHA256SUMS">SHA-256</a>
+  <a href="README.md">Read in English</a> · <a href="NOTICE.md">حقوق الأصول</a> · <a href="SHA256SUMS">SHA-256</a>
 </div>
 
 <br>
