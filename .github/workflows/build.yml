@@ -1,0 +1,49 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    name: Windows x64
+    runs-on: windows-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Install the MinGW-w64 toolchain
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: true
+          install: >-
+            mingw-w64-x86_64-gcc
+            mingw-w64-x86_64-binutils
+
+      - name: Build
+        shell: pwsh
+        run: |
+          $env:PATH = "C:\msys64\mingw64\bin;$env:PATH"
+          g++ -dumpmachine
+          .\build.ps1
+
+      - name: Check the result
+        shell: pwsh
+        run: |
+          $exe = 'build\MyCat.exe'
+          if (!(Test-Path $exe)) { throw 'No executable was produced.' }
+          Get-Item $exe | Select-Object Name, Length
+          Get-FileHash $exe -Algorithm SHA256 | Select-Object -ExpandProperty Hash
+
+      - name: Upload the executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: MyCat-win64
+          path: build/MyCat.exe
+          if-no-files-found: error
