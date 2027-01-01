@@ -7,6 +7,10 @@
     <img src="https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84-Windows%20x64-2B2440?style=for-the-badge&logo=windows11&logoColor=FFE6BD" alt="تحميل MyCat لويندوز">
   </a>
 
+  <br>
+
+  <b><a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat.exe">تحميل مباشر: MyCat.exe، 8.5 ميجابايت، بدون مثبّت</a></b>
+
   <br><br>
 
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2B2440?style=flat-square" alt="ويندوز 10 و11">

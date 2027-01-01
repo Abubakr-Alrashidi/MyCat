@@ -7,6 +7,10 @@
     <img src="https://img.shields.io/badge/Download-Windows%20x64-2B2440?style=for-the-badge&logo=windows11&logoColor=FFE6BD" alt="Download MyCat for Windows">
   </a>
 
+  <br>
+
+  <b><a href="https://github.com/Abubakr-Alrashidi/MyCat/releases/latest/download/MyCat.exe">Direct download: MyCat.exe, 8.5 MB, no installer</a></b>
+
   <br><br>
 
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2B2440?style=flat-square" alt="Windows 10 and 11">
