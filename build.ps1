@@ -19,8 +19,11 @@ try {
     if ($Community) { $defines += '-DMYCAT_COMMUNITY' }
     & windres @defines cat.rc -O coff -o build/cat.res
     if ($LASTEXITCODE) { throw 'Resource compilation failed.' }
+    # A modern subsystem version and an application manifest both keep Windows
+    # from reading the executable as an unpacked XP-era binary.
     $options = @('-std=c++20', '-O2', '-s', '-static', '-municode', '-mwindows',
-                 '-finput-charset=UTF-8', '-Wl,--no-insert-timestamp')
+                 '-finput-charset=UTF-8', '-Wl,--no-insert-timestamp',
+                 '-Wl,--major-subsystem-version,6', '-Wl,--minor-subsystem-version,1')
     if (!$LocalSettings) { $options += '-DMYCAT_SINGLE' }
     $libs = @('-lgdiplus', '-lgdi32', '-lcomdlg32', '-lshell32', '-lole32', '-loleaut32',
               '-luuid', '-lwinmm', '-lxinput9_1_0')

@@ -1,6 +1,7 @@
 // Embed both the application icon and the license notice in the executable.
 1 ICON "MyCat.ico"
 2 RCDATA "LICENSE"
+1 24 "app.manifest"
 
 #include <winres.h>
 101 DIALOGEX 0, 0, 266, 86
